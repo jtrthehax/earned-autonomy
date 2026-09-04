@@ -156,5 +156,3 @@ Joel Robinson
 
 Published specification: github.com/jtrthehax/earned-autonomy  
 Implementation: github.com/jtrthehax/home-intelligence-platform
-
-5. **Closes with a direct call to action** that ties the specific technical solution to the senator's existing legislative framework.

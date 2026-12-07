@@ -2,7 +2,7 @@
 
 **Author:** Joel Robinson  
 **Status:** Published  
-**DOI:** *(insert once assigned)*  
+**DOI:** 10.5281/zenodo.23192661  
 **License:** CC BY 4.0
 
 ## What This Paper Argues
@@ -34,4 +34,4 @@ Autonomous AI systems currently conflate values alignment with execution governa
 
 ## Cite As
 
-Robinson, J. (2026). *Earned Autonomy: The Execution Gate Problem in Autonomous AI Systems.* DOI: *(insert once assigned)*
+Robinson, J. (2026). *Earned Autonomy: The Execution Gate Problem in Autonomous AI Systems.* DOI: 10.5281/zenodo.23192661
